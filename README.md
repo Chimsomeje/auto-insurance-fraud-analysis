@@ -22,3 +22,26 @@ Using Excel PivotTables, PivotCharts, calculated KPIs, and interactive dashboard
 3. Driver & Claims History: Analysis of age groups, driver ratings, past claims, and agent types.
 
 4. Accident & Claim Circumstances: Examination of accident location, police reports, witness presence, policy-to-accident timing, and deductibles.
+## Key Performance Indicators (KPIs)
+-Total Insurance Claims
+
+-Fraud-Detected Claims
+
+-Non-Fraud Claims
+
+-Overall Fraud Rate
+
+-Fraud-to-Non-Fraud Ratio
+## Tools & Techniques
+-Microsoft Excel: Data cleaning, transformation, calculated fields, and analysis.
+
+-PivotTables: Aggregation and comparison of claim characteristics.
+
+-PivotCharts: Visual exploration of fraud patterns and trends.
+
+-Interactive Dashboards: KPI reporting, slicers, and interactive filtering.
+
+-Data Analysis: Fraud-rate calculations and comparative analysis across claim segments.
+## Project Outcome
+The project provides an interactive view of historical auto insurance fraud patterns, highlighting differences in fraud rates across policy, vehicle, driver, and accident-related characteristics. These insights demonstrate how Excel can be used to transform insurance claims data into actionable analytical reporting and support more informed claims review.
+Note: The analysis identifies associations with historical fraud labels; these patterns should not be interpreted as proof of fraud or as a standalone fraud prediction model.
