@@ -81,7 +81,7 @@ Overall fraud rate: 5.99% of the 15,419 claims were classified as fraudulent.
 
 8. Historical trend: The fraud rate declined from 6.66% in 1994 to 5.22% in 1996.
    
-Note: These findings represent associations in historical claims data (1994–1996), not proof of fraud or causation. Fraud rates should be interpreted alongside claim volumes, particularly for categories with small sample sizes.
+Note: The analysis identifies associations with historical fraud labels; these patterns should not be interpreted as proof of fraud or as a standalone fraud prediction model.
 
 
 
