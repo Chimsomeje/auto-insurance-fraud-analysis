@@ -46,3 +46,7 @@ Using Excel PivotTables, PivotCharts, calculated KPIs, and interactive dashboard
 The project provides an interactive view of historical auto insurance fraud patterns, highlighting differences in fraud rates across policy, vehicle, driver, and accident-related characteristics. These insights demonstrate how Excel can be used to transform insurance claims data into actionable analytical reporting and support more informed claims review.
 
 Note: The analysis identifies associations with historical fraud labels; these patterns should not be interpreted as proof of fraud or as a standalone fraud prediction model.
+
+## Project Screenshot
+<img width="1695" height="844" alt="policy_characteristics" src="https://github.com/user-attachments/assets/b6d97ea7-7490-4233-8782-9b93b6e56d79" />
+
