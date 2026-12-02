@@ -49,37 +49,37 @@ Using Excel PivotTables, PivotCharts, calculated KPIs, and interactive dashboard
 <img width="1665" height="862" alt="accident_circumstance" src="https://github.com/user-attachments/assets/a82c3a0b-fea2-4e36-a147-b4f2bbfec53b" />
 
 ## Key Insights
-Overall fraud rate: 5.99% of the 15,419 claims were classified as fraudulent.
+1. Overall fraud rate: 6% of the 15,419 claims were classified as fraudulent.
 
-1. Policy type: All Perils policies recorded the highest fraud rate (10.16%), compared with Collision (7.30%) and Liability (0.72%).
-
-
-
-2. Vehicle category: Utility vehicles had the highest fraud rate (11.25%), followed by Sedans (8.22%).
+2. Policy type: All Perils policies recorded the highest fraud rate (10.16%), compared with Collision (7.30%) and Liability (0.72%).
 
 
 
-3. Vehicle value: Vehicles valued below $20,000 recorded a higher fraud rate (9.40%) than those valued between $60,000 and $69,000 (4.60%).
+3. Vehicle category: Utility vehicles had the highest fraud rate (11.25%), followed by Sedans (8.22%).
 
 
 
-4. Claims history: Drivers with no previous claims had the highest fraud rate (7.79%), while those with more than four previous claims had the lowest (3.38%).
+4. Vehicle value: Vehicles valued below $20,000 recorded a higher fraud rate (9.40%) than those valued between $60,000 and $69,000 (4.60%).
 
 
 
-5. Accident circumstances: Rural accidents recorded a higher fraud rate (8.33%) than urban accidents (5.72%).
+5. Claims history: Drivers with no previous claims had the highest fraud rate (7.79%), while those with more than four previous claims had the lowest (3.38%).
 
 
 
-6. Reporting and witnesses: Claims without police reports (6.05%) or witnesses (6.00%) had higher fraud rates than claims with either (3.74% and 3.45%, respectively).
+6. Accident circumstances: Rural accidents recorded a higher fraud rate (8.33%) than urban accidents (5.72%).
 
 
 
-7. Policy inception: Accidents occurring 8–15 days after policy inception recorded the highest fraud rate (9.09%) among the reported time intervals.
+7. Reporting and witnesses: Claims without police reports (6.05%) or witnesses (6.00%) had higher fraud rates than claims with either (3.74% and 3.45%, respectively).
 
 
 
-8. Historical trend: The fraud rate declined from 6.66% in 1994 to 5.22% in 1996.
+8. Policy inception: Accidents occurring 8–15 days after policy inception recorded the highest fraud rate (9.09%) among the reported time intervals.
+
+
+
+9. Historical trend: The fraud rate declined from 6.66% in 1994 to 5.22% in 1996.
    
 Note: The analysis identifies associations with historical fraud labels; these patterns should not be interpreted as proof of fraud or as a standalone fraud prediction model.
 
