@@ -47,10 +47,9 @@ Using Excel PivotTables, PivotCharts, calculated KPIs, and interactive dashboard
 <img width="1878" height="866" alt="vehicle_characheristics" src="https://github.com/user-attachments/assets/f575bd92-3d6e-4ab5-9bee-f151558bf8dd" />
 <img width="1665" height="858" alt="driver_history" src="https://github.com/user-attachments/assets/6d1635a6-2fa8-44de-99ba-0a5ed83f8539" />
 <img width="1665" height="862" alt="accident_circumstance" src="https://github.com/user-attachments/assets/a82c3a0b-fea2-4e36-a147-b4f2bbfec53b" />
+
 ## Key Insights
 Overall fraud rate: 5.99% of the 15,419 claims were classified as fraudulent.
-
-
 
 1. Policy type: All Perils policies recorded the highest fraud rate (10.16%), compared with Collision (7.30%) and Liability (0.72%).
 
